@@ -42,6 +42,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp proj/PotatoOptimize/app/build/outputs/apk/release/app-release.apk PotatoOptimize.apk
-          if [ -f novidades.txt ]; then cp novidades.txt notes.txt; else echo "APK gerado automaticamente" > notes.txt; fi
-          gh release create "build-${{ github.run_number }}" PotatoOptimize.apk --title "Build ${{ github.run_number }}" --notes-file notes.txt
+          VER=$(grep -o 'versionName = "[^"]*"' proj/PotatoOptimize/app/build.gradle.kts | cut -d'"' -f2)
+          cp proj/PotatoOptimize/app/build/outputs/apk/release/app-release.apk "PotatoOptimize-$VER.apk"
+          if [ -f novidades.txt ]; then cp novidades.txt notes.txt; else cp proj/PotatoOptimize/app/src/main/assets/novidades.txt notes.txt; fi
+          gh release create "v$VER-build${{ github.run_number }}" "PotatoOptimize-$VER.apk" --title "Potato Optimize $VER" --notes-file notes.txt
