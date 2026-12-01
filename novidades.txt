@@ -1,0 +1,18 @@
+## 3.0
+- Bolinha flutuante com a temperatura da bateria: verde, amarelo, vermelho e roxo
+- Toque na bolinha para abrir o painel rápido e segure para restaurar tudo
+- Ultra Batata saiu do experimental e agora adapta a interface, então os apps não ficam gigantes
+- Maiores consumidores de RAM na tela Limpar RAM
+- Congelar apps, de forma reversível
+- Tela de Novidades dentro do app
+- Assinatura fixa para as próximas versões instalarem por cima
+
+## 2.0
+- Tela de loading, monitor de RAM e temperatura
+- Ferramentas: limpar RAM, limpar cache, otimizar apps e desempenho sustentado
+- Jogos: resolução e FPS por jogo
+- Quatro perfis, incluindo Ultra Batata
+
+## 1.0
+- Perfis de resolução com Shizuku
+- Confirmação de 15 segundos e botão Restaurar tudo
